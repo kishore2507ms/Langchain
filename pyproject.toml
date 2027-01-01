@@ -1,0 +1,25 @@
+[project]
+name = "langchain-learning-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kishore2507ms", email = "kishore2507ms@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.1",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+langchain-learning-lab = "langchain_learning_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
